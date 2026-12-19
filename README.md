@@ -1,4 +1,5 @@
 # URL Shortener 
+A URL shortening service that generates compact, shareable links with redirect handling, built on a FastAPI backend and React frontend.
 
 ## Key Features
 * **High Performance:** Designed to scale up to **100,000 requests per minute**.
